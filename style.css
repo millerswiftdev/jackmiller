@@ -1,259 +1,142 @@
 :root {
-    --red: rgb(253, 0, 1)
-    --white: #ffffff;
+  --bg-color: #1a1a1a;
+  --header-color: #ffffff;
+  --subheader-color: #b2b2b2;
+  --accent-color: #0066cc;
+}
+
+/* Layout */
+body, html {
+    padding: 0px;
+    height: 100dvh;
+    overflow-x: hidden;
+}
+
+footer {
+    background-color: #040912;
+    padding: 10px;
+}
+
+footer, h6 {
+  text-align: center;
+}
+
+.subsection {
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.sub-image {
+    max-width: 600px;
+    min-width: 200px;
+    width: auto;
+}
+
+p {
+    padding: 0;
+    margin: 0;
+}
+
+.social {
+    padding-right: 8px;
+    padding-bottom: 0;
+    margin: 0;
+}
+
+.project {
+    padding-left: 20px;
+}
+
+.intro {
+    margin-bottom: 25px;
+}
+
+@keyframes focus-zoom {
+  0%, 100% {
+    transform: scale(0.88);
+    opacity: 0.35;
   }
-  
-
-.white {
-    color: white;
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
 }
 
-.red {
-    color: rgb(253, 0, 1);
+.project {
+  animation: focus-zoom linear both;
+  animation-timeline: view();
+  animation-range: cover 0% cover 100%;
 }
 
-.video-h1 {
-    font-size: 60px !important;
-    font-weight: 800;
+
+
+/* Fonts */
+
+h1, h2, h3, h4, h5, h6, p {
+    font-family: system-ui, -apple-system, sans-serif;
 }
 
-.video-h3, a {
-    text-decoration: none;
-    text-decoration-line: none;
+h1 {
     font-weight: 600;
 }
 
-.footer-box {
-    background-color: rgb(0, 0, 0) !important;
+h2 {
+    font-weight: 500;
 }
 
-@media screen and (max-width: 1000px) {
-    .navbar {
-        display: none;
-    }
+h3 {
+    font-weight: 300;
 }
 
-@media screen and (min-width: 1001px) {
-    .mobile-navbar {
-        display: none;
-    }
+h4, h5, h6 {
+    font-weight: 200;
 }
 
-.mobile-navbar-content {
-    position: relative;
-    display: flex;
-    align-items: center;
-    padding: 10px;
-    height: 85px;
-}
-
-.mobile-navbar-content h3 {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    margin: 0;
-  }
-
-  .hamburger {
-    margin-left: auto;
-    cursor: pointer;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-
-  .hamburger span {
-    width: 25px;
-    height: 3px;
-    background-color: #333;
-    border-radius: 2px;
-  }
-
-  .slide-navbar {
-    position: fixed;
-    top: 0;
-    right: -75%; /* Starts off-screen */
-    width: 75%; /* Covers 3/4 of the screen */
-    height: 100%;
-    background-color: white;
-    color: black;
-    transition: right 0.3s ease;
-    align-items: center;
-    display: flex;
-  }
-
-  .slide-navbar.open {
-    right: 0; /* Slides into view */
-  }
-
-  .slide-navbar ul {
-    list-style: none;
-    padding: 0;
-  }
-  .slide-navbar li a{
-    color: #ffffff !important;
+a {
     text-decoration: none;
-    font-size: 30px;
-    z-index: 100;
-
-  }
-
-  .slide-navbar ul li {
-    margin: 5px 0;
-  }
-
-  .slide-navbar  {
-    color: #ffffff !important;
-    text-decoration: none;
-    font-size: 18px;
-    z-index: 100;
-  }
-
-  .overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.5);
-    display: none;
-    z-index: 12; /* Ensures the overlay is behind the navbar */
-  }
-
-  .overlay.active {
-    display: block;
-  }
-
-  .mobile-links {
-    text-align: right;
-    width: 100%;
-    padding: 0 25px;
-    padding-bottom: px;
-  }
-
-  .icon-list li {
-    display: inline-block;
-    padding: 10px;
-  }
-
-  .social-container {
-    position: absolute;
-    bottom: 70px;
-    right: 25px;
-    padding: 0 15px !important;
-  }
-
-  .close-icon {
-    position: absolute;
-top: 30px;
-right: 25px;
-overflow: hidden;
-cursor: pointer;
-  }
-
-  .close-icon svg {
-    fill: #ffffff;
-  }
-
-  .material-regular {
-    background-color: rgba(25, 25, 25, 0.978); /* Light translucent background */
-    backdrop-filter: blur(90px) saturate(180%);
-    -webkit-backdrop-filter: blur(10px) saturate(180%);
-    border-radius: 12px;
-    padding: 20px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
 }
 
-.mobile-navbar {
-  background-color: black;
-}
+/* Colors */
 
 body {
-  overflow-x: hidden;
-  
+    background-color: #000000; /* Fallback */
 }
 
-.footer-icon {
-  font-size: 25px;
+.intro {
+    background-image: linear-gradient(
+    to bottom,
+    #071426 0%,
+    #02060d 35%,
+    #000000 100%
+  );
 }
 
-#header {
-  z-index: 9999;
+
+
+h1,h2 {
+    color: var(--header-color);
 }
 
-.nav-link {
-  padding-left: .7rem !important;
-  padding-right: .7rem !important;
+h3,h4,h5,h6,p {
+    color: var(--subheader-color);
 }
 
-.glass {
-  color: white;
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(2px) saturate(180%);
-  border: 0.0625rem solid rgba(255, 255, 255, 0.8);
-  border-radius: 2rem;
-  padding: .6rem;
-  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), inset 0 4px 20px rgba(255, 255, 255, 0.3);
-}
-.glass-yellow {
-  color: white;
-  background: rgba(230, 180, 0, 0.461);
-  backdrop-filter: blur(2px) saturate(180%);
-  border: 0.0625rem solid rgba(255, 255, 255, 0.8);
-  border-radius: 2rem;
-  padding: .4rem;
-  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), inset 0 4px 20px rgba(255, 255, 255, 0.3);
-}
-.glass-green {
-  color: white;
-  background: rgba(60, 255, 0, 0.25);
-  backdrop-filter: blur(2px) saturate(180%);
-  border: 0.0625rem solid rgba(255, 255, 255, 0.8);
-  border-radius: 2rem;
-  padding: .6rem;
-  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), inset 0 4px 20px rgba(255, 255, 255, 0.3);
+a {
+    color: rgb(105, 105, 105)
 }
 
-.artwork {
-  margin-top: 20px;
-  max-width: 400px;
-  display: flex;
-  flex-direction: column;
+a:hover {
+    color: rgb(0, 132, 176)
 }
 
-.app-card {
-  height: 250px;
-  align-items: center;
-  vertical-align: middle;
-  background-size: cover;
-  width: 50vw;
-  height: 80vh;
-  background-position: center;
-  display: flex;
-  align-items: center;
-  background-color: rgba(63, 63, 63, 0.908);
-  background-blend-mode: multiply;
-}
-.app-card h1 {
-  color: white;
-  margin-left: auto;
-  margin-right: auto;
-}
-.about-content {
-  max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
-  padding: 0 20px;
-}
-.about-image {
-  width: 250px;
-  border-radius: 50%;
-  margin-bottom: 20px;
-  margin-left: auto;
-  margin-right: auto;
+hr {
+    height: 4px;
+    background-color: rgb(105, 105, 105);
 }
 
-.desktop-home {
-  padding-left: 15px;
-  padding-right: 15px;
+/* Symbols */
+
+.laurel {
+    width: auto;
+    height: 20px;
 }
