@@ -12,7 +12,36 @@ body, html {
     overflow-x: hidden;
 }
 
+.intro {
+    padding: 30px;
+}
+
+.opening-section {
+    margin-top: 200px;
+    display: block;
+}
+@media (min-width: 1168px) {
+  .opening-section {
+    display: flex;
+  }
+}
+
+.vertical-line {
+    width: 20px;
+    position: sticky;
+}
+
+@media (min-width: 768px) {
+  .ipod {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 700px;
+    padding-left: 80px;
+  }
+}
+
 footer {
+    position:static;
     background-color: #040912;
     padding: 10px;
 }
@@ -23,7 +52,6 @@ footer, h6 {
 
 .subsection {
     padding-left: 20px;
-    padding-top: 20px;
 }
 
 .sub-image {
@@ -44,17 +72,43 @@ p {
 }
 
 .project {
-    padding-left: 20px;
+    padding-left: 10px;
+    margin-bottom: 20px;
 }
+
+
+
+.section-title {
+    padding-right: 20px;
+    
+    position: relative;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+@media (min-width: 1168px) {
+  .section-title {
+    position: fixed;
+    padding-left: 80px;
+    height: 400px;
+    border-right: 2px solid #3c3c3c;
+    padding-right: 50px;
+    }
+}
+
 
 .intro {
     margin-bottom: 25px;
+    position: fixed;
+    width: 100vw;
+    padding-bottom: 20px;
+    z-index: 9999;
 }
 
 @keyframes focus-zoom {
   0%, 100% {
-    transform: scale(0.88);
-    opacity: 0.35;
+    transform: scale(0.75);
+    opacity: 0.15;
   }
   50% {
     transform: scale(1);
