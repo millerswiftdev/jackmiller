@@ -187,6 +187,10 @@ a {
     text-decoration: none;
 }
 
+.date {
+    padding-left: 4px;
+}
+
 /* Colors */
 
 body {
